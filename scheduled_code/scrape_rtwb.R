@@ -13,7 +13,9 @@ yesterdays_url <- paste0(
   # Year 3.5 base URL
   # 'https://dcs.whoi.edu/mdoc2410/mdoc2410_mdoc_html/mdoc2410_mdoc_summary_',
   # Year 4 base URL
-  "http://dcs.whoi.edu/mdoc2505/mdoc2505_mdoc_html/mdoc2505_mdoc_summary_",
+  # "http://dcs.whoi.edu/mdoc2505/mdoc2505_mdoc_html/mdoc2505_mdoc_summary_",
+  ## Year 5 base URL
+  "https://dcs.whoi.edu/mdoc2612/mdoc2612_mdoc_html/mdoc2612_mdoc_summary_",
   yesterday,
   ".html"
 ) |>
@@ -48,8 +50,9 @@ sheet_append(
   # Year 2 URL for "Webscraper_TallyPeriods_year2" (HIDDEN)
   # Year 3 URL for "Webscraper_TallyPeriods_year3" (HIDDEN)
   # Year 3.5 URL for "Webscraper_TallyPeriods_year3.5" (HIDDEN)
-  # Year 4 URL for "Webscraper_TallyPeriods_year4"
-  "https://docs.google.com/spreadsheets/d/1m3-4X8IdM3QxSYHk1pNeSXZzg7rbxba6XHP-28LfwgA",
+  # Year 4 URL for "Webscraper_TallyPeriods_year4" (HIDDEN)
+  # Year 5 URL for "Webscraper_TallyPeriods_year5"
+  "https://docs.google.com/spreadsheets/d/1WBdvc6WY73-ormX3wQ0qnxISF_R2lDWnqTc5vb0lTuE",
   n_reviewed,
   sheet = 1
 )

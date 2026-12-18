@@ -14,7 +14,9 @@ whales_html <- read_html(
   # Year 3.5 URL
   # "https://dcs.whoi.edu/mdoc2410/mdoc2410_mdoc.shtml"
   # Year 4 URL
-  "https://dcs.whoi.edu/mdoc2505/mdoc2505_mdoc.shtml"
+  # "https://dcs.whoi.edu/mdoc2505/mdoc2505_mdoc.shtml"
+  # Year 5 URL
+  "https://dcs.whoi.edu/mdoc2612/mdoc2612_mdoc.shtml"
 )
 
 # Pull out the table using the XPath
@@ -103,8 +105,9 @@ occurrence_sheet <-
   # Year 2 URL for "Webscraper_Real-time whale occurrence Monthly_year2" (HIDDEN)
   # Year 3 URL for "Webscraper_Real-time whale occurrence Monthly_year3" (HIDDEN)
   # Year 3.5 URL for "Webscraper_Real-time whale occurrence Monthly_year3.5" (HIDDEN)
-  # Year 4 URL for "Webscraper_Real-time whale occurrence Monthly_year4"
-  "https://docs.google.com/spreadsheets/d/1n6W4THNu17G7oWmVrdIsF0GhLCx4eDAjdzyqYd1MSJQ"
+  # Year 4 URL for "Webscraper_Real-time whale occurrence Monthly_year4" (HIDDEN)
+  # Year 5 URL for "Webscraper_Real-time whale occurrence Monthly_year5"
+  "https://docs.google.com/spreadsheets/d/1fQS5kMRFmFquWSr9GJ9BncuhpFgBW_J-GescuENh5w4"
 
 # Remove previously-scraped sheets (anything containing the text "Scraper - " in
 #   its name)
