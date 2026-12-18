@@ -3,15 +3,17 @@
 
 # Scrape data from the Ocean City buoy site using GitHub Actions
 
+## ! Note: Scheduled scrapers have moved from GitHub Actions to the *delphinus* server
+
 Files in this repository relate to scraping the data on the [Ocean City
 Real-time Whale Buoy (RTWB)
-website](http://dcs.whoi.edu/mdoc0722/mdoc0722_mdoc.shtml).
+website](https://dcs.whoi.edu/mdoc2410/mdoc2410_mdoc.shtml).
 
 ## Summarize number of analyzed periods
 
 This repository uses a GitHub Action to scrape the number of tracks per
 day on the [“Automated detection data”
-table](http://dcs.whoi.edu/mdoc0722/mdoc0722_mdoc_html/mdoc0722_mdoc_summary.html#table).
+table](https://dcs.whoi.edu/mdoc2410/mdoc2410_mdoc_html/mdoc2410_mdoc_summary.html#table).
 The table is scraped and results posted to a Google Sheet on the private
 TailWinds Google Drive every day at 09:00 UTC.
 
@@ -33,11 +35,14 @@ and change the second date in [line
 27](https://github.com/Tail-Winds/rtwb-scrape/blob/main/other_code/scrape_rtwb_to_current.R#L27)
 with yesterday’s date to bring everything up to date.
 
+If running from *delphinus*, make sure the correct `.Renviron` file has
+the correct PAT.
+
 ## Daily occurrence table
 
 Another GitHub Action is used to pull in the table under “Data analyst
 review” on the [RTWB
-website](http://dcs.whoi.edu/mdoc0722/mdoc0722_mdoc.shtml). The routine
+website](https://dcs.whoi.edu/mdoc2410/mdoc2410_mdoc.shtml). The routine
 sources
 [`daily_occurrence_scraper.R`](https://github.com/Tail-Winds/rtwb-scrape/blob/main/scheduled_code/daily_occurrence_scraper.R)
 and runs immediately after that outlined above at 9:00AM UTC.
